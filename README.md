@@ -2,7 +2,7 @@
 
 I’m an Electronic Engineering senior at Tech University of Korea. I build and test embedded control systems that connect software, sensors, and actuators.
 
-[See the C++17 steering port and comparison](https://github.com/oty-auto/nssur-autonomous-vehicle#c17-steering-calculation-and-verification) · [Read the NSSUR path-delay investigation](https://github.com/oty-auto/nssur-autonomous-vehicle/blob/main/path-update-delay.md) · [Run the standalone Python reproduction](https://github.com/oty-auto/nssur-autonomous-vehicle/blob/main/path_update_replay.py)
+[C++17 ROS 2 intersection follower](https://github.com/oty-auto/nssur-autonomous-vehicle/tree/main/cpp_ros2) · [Ubuntu build and integration test](https://github.com/oty-auto/nssur-autonomous-vehicle/actions/runs/46911367768) · [NSSUR path-delay investigation](https://github.com/oty-auto/nssur-autonomous-vehicle/blob/main/path-update-delay.md) · [Python reproduction](https://github.com/oty-auto/nssur-autonomous-vehicle/blob/main/path_update_replay.py)
 
 ## Selected engineering work
 
@@ -10,7 +10,7 @@ I’m an Electronic Engineering senior at Tech University of Korea. I build and 
 
 - Led the student team’s electrical and software work. Integrated camera, LiDAR, GNSS and IMU in ROS 2 with Python and linked the controller to STM32F439 C firmware for steering, braking and drive over 500 kbit/s CAN. Designed the controller interface PCB, laid out the board, fabricated it and checked its operation.
 - Reproduced path loss at 10 Hz path updates and a 150 ms follower delay. Revised path retention and source matching, and verified the change in offline regressions. Added an initial steering-direction guard and observed the wheel response on the vehicle.
-- The post-project C++17 Pure Pursuit port matched the archived Python target selection and steering outputs on 1,020 synthetic inputs.
+- The follow-up C++17 ROS 2 Humble intersection follower was built on Ubuntu. Its seven output topics matched the archived Python node across 16 integration scenarios.
 - Tuned Pure Pursuit using recorded data. K-City pretests covered straight driving, intersection turns, restart after a three-second stop, and straight passage through a signalized intersection without manual intervention. The official braking test was a separate event.
 
 ### Go2 control integration · SkyAutoNet internship
