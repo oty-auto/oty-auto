@@ -2,7 +2,7 @@
 
 I’m an Electronic Engineering senior at Tech University of Korea. I build and test embedded control systems that connect software, sensors, and actuators.
 
-[C++17 ROS 2 intersection follower](https://github.com/oty-auto/nssur-autonomous-vehicle/tree/main/cpp_ros2) · [Ubuntu build and integration test](https://github.com/oty-auto/nssur-autonomous-vehicle/actions/runs/46911367768) · [NSSUR path-delay investigation](https://github.com/oty-auto/nssur-autonomous-vehicle/blob/main/path-update-delay.md) · [Python reproduction](https://github.com/oty-auto/nssur-autonomous-vehicle/blob/main/path_update_replay.py)
+[K-City vehicle pretest video](https://github.com/oty-auto/nssur-autonomous-vehicle#k-city-vehicle-pretest) · [C++17 ROS 2 intersection follower](https://github.com/oty-auto/nssur-autonomous-vehicle/tree/main/cpp_ros2) · [Ubuntu build and integration test](https://github.com/oty-auto/nssur-autonomous-vehicle/actions/runs/46911367768) · [NSSUR path-delay investigation](https://github.com/oty-auto/nssur-autonomous-vehicle/blob/main/path-update-delay.md) · [Python reproduction](https://github.com/oty-auto/nssur-autonomous-vehicle/blob/main/path_update_replay.py)
 
 ## Selected engineering work
 
