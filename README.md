@@ -2,15 +2,15 @@
 
 I’m an Electronic Engineering senior at Tech University of Korea. I build and test embedded control systems that connect software, sensors, and actuators.
 
-[K-City vehicle pretest video](https://github.com/oty-auto/nssur-autonomous-vehicle#k-city-vehicle-pretest) · [C++17 ROS 2 intersection follower](https://github.com/oty-auto/nssur-autonomous-vehicle/tree/main/cpp_ros2) · [Ubuntu build and integration test](https://github.com/oty-auto/nssur-autonomous-vehicle/actions/runs/46911367768) · [NSSUR path-delay investigation](https://github.com/oty-auto/nssur-autonomous-vehicle/blob/main/path-update-delay.md) · [Python reproduction](https://github.com/oty-auto/nssur-autonomous-vehicle/blob/main/path_update_replay.py)
+[C++17 ROS 2 intersection follower](https://github.com/oty-auto/nssur-autonomous-vehicle/tree/main/cpp_ros2) · [Ubuntu build and integration test](https://github.com/oty-auto/nssur-autonomous-vehicle/actions/runs/46911367768) · [K-City vehicle pretest video](https://github.com/oty-auto/nssur-autonomous-vehicle#k-city-vehicle-pretest) · [NSSUR path-delay investigation](https://github.com/oty-auto/nssur-autonomous-vehicle/blob/main/path-update-delay.md)
 
 ## Selected engineering work
 
 ### Autonomous vehicle control · Team NSSUR project lead
 
-- Led the student team’s electrical and software work. Integrated camera, LiDAR, GNSS and IMU in ROS 2 with Python and linked the controller to STM32F439 C firmware for steering, braking and drive over 500 kbit/s CAN. Designed the controller interface PCB, laid out the board, fabricated it and checked its operation.
+- Implemented the ROS 2 intersection path follower in C++17 and tested it on the vehicle. In a separate Ubuntu integration run, all seven output topics matched the earlier implementation across 16 scenarios.
+- Led the student team’s electrical and software work. Integrated camera, LiDAR, GNSS and IMU in ROS 2 and linked the controller to STM32F439 C firmware for steering, braking and drive over 500 kbit/s CAN. Designed, fabricated and tested the controller interface PCB.
 - Reproduced path loss at 10 Hz path updates and a 150 ms follower delay. Revised path retention and source matching, and verified the change in offline regressions. Added an initial steering-direction guard and observed the wheel response on the vehicle.
-- The follow-up C++17 ROS 2 Humble intersection follower was built on Ubuntu. Its seven output topics matched the archived Python node across 16 integration scenarios.
 - Tuned Pure Pursuit using recorded data. K-City pretests covered straight driving, intersection turns, restart after a three-second stop, and straight passage through a signalized intersection without manual intervention. The official braking test was a separate event.
 
 ### Go2 control integration · SkyAutoNet internship
